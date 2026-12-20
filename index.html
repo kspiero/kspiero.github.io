@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kévin Spiero · Ingénieur logiciel, systèmes embarqués et autonomes</title>
+<meta name="description" content="Portfolio de Kévin Spiero, ingénieur logiciel C++ embarqué sur drones de surface autonomes (USV) chez Exail. Projets, parcours, compétences et CV.">
+<meta property="og:title" content="Kévin Spiero · Ingénieur logiciel embarqué">
+<meta property="og:description" content="Drones de surface, moteurs et applications web : projets, parcours et CV.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kspiero.github.io/">
+<meta name="theme-color" content="#0A1520">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A1520}
+a{color:#FF7A1A;text-decoration:none}a:hover{color:#FFA25C}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+a.card:hover{border-color:#FF7A1A}
+@media (max-width:760px){.hero-grid{grid-template-columns:minmax(0,1fr)!important}.radar{display:none!important}.proj-grid{grid-template-columns:minmax(0,1fr)!important}.facts{grid-template-columns:repeat(2,minmax(0,1fr))!important}.h1{font-size:48px!important}}
+
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a:focus-visible,button:focus-visible{outline:2px solid #5CD6C9;outline-offset:3px}
+.filter{min-height:44px;padding:0 16px;border-radius:999px;font-size:13px;cursor:pointer;background:transparent;color:#B7C6D2;border:1px solid #2B4558}
+.filter[aria-pressed="true"]{background:#FF7A1A;color:#0A1520;border-color:#FF7A1A}
+.card{display:flex;flex-direction:column;gap:14px;padding:24px;background:#0F1E2B;border:1px solid #1E3344;border-radius:10px;color:#E8EEF2;min-height:220px;box-sizing:border-box}
+.card h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:22px;line-height:1.2}
+.card p{margin:0;color:#B7C6D2;font-size:15px;flex-grow:1}
+.card .top{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:#9FB2C1;letter-spacing:.06em}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px}
+.card .tags span{font-size:12px;padding:4px 8px;border:1px solid #2B4558;border-radius:4px;color:#B7C6D2}
+</style>
+</head>
+<body>
+<div id="app" style="min-height: 100vh; background: #0A1520; color: #E8EEF2; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.55">
+
+<!-- NAV -->
+<header style="border-bottom: 1px solid #1E3344">
+<nav aria-label="Navigation principale" style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<a href="#top" style="display: flex; gap: 10px; align-items: center; color: #E8EEF2; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: 0.02em">
+<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" fill="none" stroke="#FF7A1A" stroke-width="1.6"><circle cx="11" cy="11" r="9"></circle><circle cx="11" cy="11" r="4.5"></circle><path d="M11 11 L18 5"></path></svg>
+KS
+</a>
+<div class="mono" style="display: flex; flex-wrap: wrap; gap: 4px; font-size: 13px; letter-spacing: 0.04em">
+<a href="#projets" style="color: #B7C6D2; padding: 12px 14px">01 / Projets</a>
+<a href="#parcours" style="color: #B7C6D2; padding: 12px 14px">02 / Parcours</a>
+<a href="#competences" style="color: #B7C6D2; padding: 12px 14px">03 / Compétences</a>
+<a href="#contact" style="color: #B7C6D2; padding: 12px 14px">04 / Contact</a>
+</div>
+</nav>
+</header>
+
+<!-- HERO -->
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px 72px">
+<div class="hero-grid" style="display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 56px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<p class="mono" style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; color: #5CD6C9; letter-spacing: 0.08em; text-transform: uppercase">
+<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #5CD6C9"></span>
+Hyères, France · 43.12°N 6.13°E
+</p>
+<h1 class="h1" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 76px; line-height: 1.0; letter-spacing: -0.02em">Kévin Spiero</h1>
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; line-height: 1.25; color: #E8EEF2; max-width: 620px">Ingénieur logiciel. Je construis les interfaces et les outils qui pilotent des <span style="color: #FF7A1A">drones</span>, des <span style="color: #FF7A1A">moteurs</span> et des <span style="color: #FF7A1A">données</span>.</p>
+<p style="margin: 0; color: #9FB2C1; max-width: 560px">Développeur C++ embarqué sur drones de surface chez Exail, ingénieur ECE Paris en systèmes embarqués, passé par Naval Group. Côté perso : TypeScript, Python et un faible pour le reverse engineering moteur.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+<a href="#projets" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; background: #FF7A1A; color: #0A1520; font-weight: 600; border-radius: 6px">Voir les projets
+<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+<a href="cv/Kevin-Spiero-CV.pdf" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border: 1px solid #FF7A1A; color: #FF7A1A; font-weight: 500; border-radius: 6px"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"></path></svg>Mon CV</a>
+<a href="https://github.com/kspiero" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border: 1px solid #2B4558; color: #E8EEF2; font-weight: 500; border-radius: 6px">GitHub</a>
+<a href="https://www.linkedin.com/in/k%C3%A9vinspiero/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border: 1px solid #2B4558; color: #E8EEF2; font-weight: 500; border-radius: 6px">LinkedIn</a>
+</div>
+</div>
+
+<!-- Radar -->
+<div class="radar" style="position: relative; aspect-ratio: 1 / 1; width: 100%; max-width: 460px; justify-self: end">
+<svg viewBox="0 0 400 400" width="100%" height="100%" role="img" aria-label="Écran radar stylisé où chaque contact est un domaine de projets">
+<g fill="none" stroke="#1E3344" stroke-width="1">
+<circle cx="200" cy="200" r="190"></circle><circle cx="200" cy="200" r="142"></circle><circle cx="200" cy="200" r="94"></circle><circle cx="200" cy="200" r="46"></circle>
+<path d="M200 10 V390 M10 200 H390"></path>
+<path d="M66 66 L334 334 M334 66 L66 334" stroke-dasharray="2 6"></path>
+</g>
+<path d="M200 200 L200 10 A190 190 0 0 1 334 66 Z" fill="#FF7A1A" fill-opacity="0.10"></path>
+<path d="M200 200 L334 66" stroke="#FF7A1A" stroke-width="1.5"></path>
+<g font-family="JetBrains Mono, monospace" font-size="11" fill="#9FB2C1">
+<text x="204" y="24">000</text><text x="372" y="196">090</text><text x="204" y="386">180</text><text x="14" y="196">270</text>
+</g>
+<g>
+<circle cx="282" cy="110" r="5" fill="#FF7A1A"></circle><circle cx="282" cy="110" r="12" fill="none" stroke="#FF7A1A" stroke-opacity="0.5"></circle>
+<text x="296" y="114" font-family="JetBrains Mono, monospace" font-size="12" fill="#E8EEF2">DRONES</text>
+<circle cx="120" cy="150" r="5" fill="#5CD6C9"></circle>
+<text x="58" y="136" font-family="JetBrains Mono, monospace" font-size="12" fill="#E8EEF2">MOTEUR</text>
+<circle cx="250" cy="290" r="5" fill="#5CD6C9"></circle>
+<text x="264" y="294" font-family="JetBrains Mono, monospace" font-size="12" fill="#E8EEF2">WEB</text>
+<circle cx="140" cy="270" r="4" fill="#9FB2C1"></circle>
+<text x="80" y="300" font-family="JetBrains Mono, monospace" font-size="12" fill="#9FB2C1">NAVAL</text>
+</g>
+</svg>
+</div>
+</div>
+
+<!-- Telemetry strip -->
+<dl class="facts mono" style="margin: 72px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid #1E3344; border-radius: 8px">
+<div style="padding: 20px 24px; border-right: 1px solid #1E3344"><dt style="font-size: 12px; color: #9FB2C1; letter-spacing: 0.08em">POSTE</dt><dd style="margin: 6px 0 0; font-size: 16px; color: #E8EEF2">Exail · USV</dd></div>
+<div style="padding: 20px 24px; border-right: 1px solid #1E3344"><dt style="font-size: 12px; color: #9FB2C1; letter-spacing: 0.08em">FORMATION</dt><dd style="margin: 6px 0 0; font-size: 16px; color: #E8EEF2">ECE Paris</dd></div>
+<div style="padding: 20px 24px; border-right: 1px solid #1E3344"><dt style="font-size: 12px; color: #9FB2C1; letter-spacing: 0.08em">STACK</dt><dd style="margin: 6px 0 0; font-size: 16px; color: #E8EEF2">C++ · TS · Python</dd></div>
+<div style="padding: 20px 24px"><dt style="font-size: 12px; color: #9FB2C1; letter-spacing: 0.08em">EXPÉRIENCE</dt><dd style="margin: 6px 0 0; font-size: 16px; color: #E8EEF2">5 ans · depuis 2021</dd></div>
+</dl>
+</section>
+
+<!-- PROJETS -->
+<section id="projets" style="border-top: 1px solid #1E3344">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: flex-end; margin-bottom: 40px">
+<div>
+<p class="mono" style="margin: 0 0 12px; font-size: 13px; color: #FF7A1A; letter-spacing: 0.08em">01 / PROJETS</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; line-height: 1.1; letter-spacing: -0.01em">Ce que j'ai construit</h2>
+</div>
+<div id="filters" role="group" aria-label="Filtrer les projets" style="display: flex; flex-wrap: wrap; gap: 8px">
+<!-- filtres générés par script.js -->
+</div>
+</div>
+
+<div id="projects" class="proj-grid" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
+<!-- cartes générées par script.js -->
+</div>
+</div>
+</section>
+
+<!-- PARCOURS -->
+<section id="parcours" style="border-top: 1px solid #1E3344">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 56px">
+<div>
+<p class="mono" style="margin: 0 0 12px; font-size: 13px; color: #FF7A1A; letter-spacing: 0.08em">02 / PARCOURS</p>
+<h2 style="margin: 0 0 20px; font-family: 'Space Grotesk', sans-serif; font-size: 44px; line-height: 1.1; letter-spacing: -0.01em">Le cap suivi</h2>
+<p style="margin: 0; color: #9FB2C1; max-width: 360px">Du naval de défense aux drones maritimes, toujours dans le Var, avec des projets perso qui gardent les mains dans le cambouis.</p>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; border-left: 1px solid #2B4558">
+<li style="position: relative; padding: 0 0 32px 32px">
+<span aria-hidden="true" style="position: absolute; left: -6px; top: 6px; width: 11px; height: 11px; border-radius: 50%; background: #FF7A1A"></span>
+<p class="mono" style="margin: 0; font-size: 13px; color: #9FB2C1">nov. 2021 — aujourd'hui</p>
+<h3 style="margin: 4px 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Exail <span style="color: #9FB2C1; font-weight: 500">· Ingénieur logiciel USV</span></h3>
+<p style="margin: 0; color: #B7C6D2">C++ embarqué sous Linux pour drones de surface. En CDI depuis oct. 2024, consultant Up Technologies avant. J'ai conçu l'évitement d'obstacles (OAS) et refondu le guidage et le pilotage. En cours : migration vers un nouveau middleware et ligne de produits logicielle pour les deux gammes d'USV. Courte mission K-motor : bare metal ARM et simulation HIL.</p>
+</li>
+<li style="position: relative; padding: 0 0 32px 32px">
+<span aria-hidden="true" style="position: absolute; left: -6px; top: 6px; width: 11px; height: 11px; border-radius: 50%; background: #5CD6C9"></span>
+<p class="mono" style="margin: 0; font-size: 13px; color: #9FB2C1">mars — sept. 2021</p>
+<h3 style="margin: 4px 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Naval Group <span style="color: #9FB2C1; font-weight: 500">· Stage de fin d'études</span></h3>
+<p style="margin: 0; color: #B7C6D2">Ligne de produit du système de combat des patrouilleurs hauturiers : modèle de variabilité sous Pure::Variants, ingénierie des exigences.</p>
+</li>
+<li style="position: relative; padding: 0 0 32px 32px">
+<span aria-hidden="true" style="position: absolute; left: -6px; top: 6px; width: 11px; height: 11px; border-radius: 50%; background: #5CD6C9"></span>
+<p class="mono" style="margin: 0; font-size: 13px; color: #9FB2C1">juin — août 2020</p>
+<h3 style="margin: 4px 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Naval Group <span style="color: #9FB2C1; font-weight: 500">· Assistant architecte systèmes de combat</span></h3>
+<p style="margin: 0; color: #B7C6D2">Outil de vérification des indicateurs de conformité pour les futurs projets (VBA, ingénierie système).</p>
+</li>
+<li style="position: relative; padding: 0 0 32px 32px">
+<span aria-hidden="true" style="position: absolute; left: -6px; top: 6px; width: 11px; height: 11px; border-radius: 50%; background: #9FB2C1"></span>
+<p class="mono" style="margin: 0; font-size: 13px; color: #9FB2C1">2018 — 2021</p>
+<h3 style="margin: 4px 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 22px">ECE Paris <span style="color: #9FB2C1; font-weight: 500">· Diplôme d'ingénieur, systèmes embarqués</span></h3>
+<p style="margin: 0; color: #B7C6D2">PFE avec Skravik : gestion d'énergie à bord d'un navire (capteurs sur bus CAN, interface SignalK). Projet Follow Me, chariot autonome sous ROS et Gazebo. Association de robotique ECEBORG, consultant électronique à la JEECE.</p>
+</li>
+<li style="position: relative; padding: 0 0 0 32px">
+<span aria-hidden="true" style="position: absolute; left: -6px; top: 6px; width: 11px; height: 11px; border-radius: 50%; background: #9FB2C1"></span>
+<p class="mono" style="margin: 0; font-size: 13px; color: #9FB2C1">2016 — 2018</p>
+<h3 style="margin: 4px 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Lycée Masséna, Nice <span style="color: #9FB2C1; font-weight: 500">· CPGE</span></h3>
+<p style="margin: 0; color: #B7C6D2">Deux années de classes préparatoires. Avant ça, Bac S spécialité maths mention Bien (2016).</p>
+</li>
+</ol>
+</div>
+</section>
+
+<!-- COMPETENCES -->
+<section id="competences" style="border-top: 1px solid #1E3344">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px">
+<p class="mono" style="margin: 0 0 12px; font-size: 13px; color: #FF7A1A; letter-spacing: 0.08em">03 / COMPÉTENCES</p>
+<h2 style="margin: 0 0 40px; font-family: 'Space Grotesk', sans-serif; font-size: 44px; line-height: 1.1; letter-spacing: -0.01em">La boîte à outils</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div style="padding: 24px; background: #0F1E2B; border: 1px solid #1E3344; border-radius: 10px">
+<h3 class="mono" style="margin: 0 0 12px; font-size: 13px; font-weight: 500; color: #FF7A1A; letter-spacing: 0.08em">LANGAGES</h3>
+<ul style="list-style: none; margin: 0; padding: 0; color: #B7C6D2; font-size: 15px">
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">C++, C</li>
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">TypeScript, JavaScript</li>
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">Python, Java</li>
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">VHDL, assembleur PIC</li>
+</ul>
+</div>
+<div style="padding: 24px; background: #0F1E2B; border: 1px solid #1E3344; border-radius: 10px">
+<h3 class="mono" style="margin: 0 0 12px; font-size: 13px; font-weight: 500; color: #FF7A1A; letter-spacing: 0.08em">EMBARQUÉ & TEMPS RÉEL</h3>
+<ul style="list-style: none; margin: 0; padding: 0; color: #B7C6D2; font-size: 15px">
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">Linux embarqué, noyau RT</li>
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">Zephyr, microcontrôleurs</li>
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">Bus CAN, KWP2000</li>
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">FPGA (Altera Max 10)</li>
+</ul>
+</div>
+<div style="padding: 24px; background: #0F1E2B; border: 1px solid #1E3344; border-radius: 10px">
+<h3 class="mono" style="margin: 0 0 12px; font-size: 13px; font-weight: 500; color: #FF7A1A; letter-spacing: 0.08em">ROBOTIQUE & SIMULATION</h3>
+<ul style="list-style: none; margin: 0; padding: 0; color: #B7C6D2; font-size: 15px">
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">ROS, Gazebo</li>
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">Unity</li>
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">Asservissement PID</li>
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">Matlab / Simulink</li>
+</ul>
+</div>
+<div style="padding: 24px; background: #0F1E2B; border: 1px solid #1E3344; border-radius: 10px">
+<h3 class="mono" style="margin: 0 0 12px; font-size: 13px; font-weight: 500; color: #FF7A1A; letter-spacing: 0.08em">OUTILS & MÉTHODES</h3>
+<ul style="list-style: none; margin: 0; padding: 0; color: #B7C6D2; font-size: 15px">
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">Git, Vivado, MPLabX</li>
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">IDA Pro (reverse)</li>
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">Angular, NestJS, PostgreSQL</li>
+<li style="padding: 10px 0; border-top: 1px solid #1E3344">Ingénierie des exigences</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="border-top: 1px solid #1E3344">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px 64px; display: flex; flex-direction: column; gap: 28px">
+<p class="mono" style="margin: 0; font-size: 13px; color: #FF7A1A; letter-spacing: 0.08em">04 / CONTACT</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; line-height: 1.05; letter-spacing: -0.02em; max-width: 800px">Un projet embarqué, un drone, une idée ? Parlons-en.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="mailto:kevin.spiero@gmail.com" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: #FF7A1A; color: #0A1520; font-weight: 600; border-radius: 6px">kevin.spiero@gmail.com</a>
+<a href="cv/Kevin-Spiero-CV.pdf" download="Kevin-Spiero-CV.pdf" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border: 1px solid #FF7A1A; color: #FF7A1A; font-weight: 500; border-radius: 6px"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"></path></svg>Télécharger mon CV</a>
+<a href="https://github.com/kspiero" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border: 1px solid #2B4558; color: #E8EEF2; border-radius: 6px">github.com/kspiero</a>
+<a href="https://www.linkedin.com/in/k%C3%A9vinspiero/" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border: 1px solid #2B4558; color: #E8EEF2; border-radius: 6px">LinkedIn</a>
+</div>
+<p class="mono" style="margin: 40px 0 0; padding-top: 24px; border-top: 1px solid #1E3344; font-size: 12px; color: #9FB2C1; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between">
+<span>© 2026 Kévin Spiero</span><span>Français · English C1 (TOEIC 900) · Español B1</span>
+</p>
+</div>
+</section>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
