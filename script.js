@@ -4,10 +4,13 @@
   const cats = { drone: 'DRONES & ROBOTIQUE', auto: 'MOTEUR & REVERSE', web: 'APPS WEB' };
   const catColor = { drone: '#FF7A1A', auto: '#5CD6C9', web: '#B7C6D2' };
   const projects = [
-    { name: 'ihm-drone', cat: 'drone', year: '2026', desc: 'Interface de contrôle de drone construite avec Angular.', tags: ['Angular', 'TypeScript'] },
-    { name: 'USVSimUnity', cat: 'drone', year: '2026', desc: 'Simulation de drone de surface (USV) sous Unity.', tags: ['C++', 'Unity'] },
+    { name: 'usv-onboard', cat: 'drone', year: '2026', desc: 'Logiciel embarqué d\u2019une flottille d\u2019USV : guidage, évitement d\u2019obstacles selon les règles COLREG, perception lidar et radar, missions en arbre de comportement.', tags: ['C++20', 'ROS 2', 'Docker'] },
+    { name: 'ihm-drone', cat: 'drone', year: '2026', desc: 'Station de contrôle au sol pour une flottille d\u2019USV, dans le navigateur : carte, commandes, alertes, missions, équipements et vidéo.', tags: ['Angular', 'TypeScript', 'ROS 2'] },
+    { name: 'USVSimUnity', cat: 'drone', year: '2026', desc: 'Simulateur temps réel d\u2019USV : physique 6 degrés de liberté sur la houle, fonds marins, radar, lidar et caméras simulés. Visualisation sous Unity ou dans le navigateur.', tags: ['C++', 'Unity', 'gRPC', 'Python'] },
+    { name: 'Cours USV', cat: 'drone', year: '2026', desc: 'Huit cours interactifs en français appliqués aux USV : automatisme, conception, radio, acoustique, optique, sonar, radar et évitement.', tags: ['HTML', 'Pédagogie'] },
+    { name: 'GhostLine', cat: 'auto', year: '2026', desc: 'Calcul de la trajectoire la plus rapide sur un circuit ou une route, affichée sur photo aérienne IGN, avec débriefing des tours par virage.', tags: ['JavaScript', 'Python', 'GPX'] },
     { name: 'ECU IAW48P2.3T', cat: 'auto', year: '2026', desc: 'Documentation et reverse engineering du calculateur Magneti Marelli d\u2019une Peugeot 206 S16.', tags: ['Reverse', 'ECU'] },
-    { name: 'OBDTuneWeb', cat: 'auto', year: '2026', desc: 'Monitoring moteur KWP2000 dans le navigateur, via Web Serial ou USB natif Android.', tags: ['TypeScript', 'Web Serial'] },
+    { name: 'OBDTuneWeb', cat: 'auto', year: '2026', desc: 'Diagnostic moteur dans le navigateur ou sur Android : OBD-II générique via ELM327, et monitoring et cartographie du calculateur IAW 48P2.3T en KWP2000.', tags: ['Angular', 'TypeScript', 'Web Serial'] },
     { name: 'LibKWPProtocol', cat: 'auto', year: '2022', desc: 'Bibliothèque C++ du protocole KWP2000, socle des outils OBDTune.', tags: ['C++', 'KWP2000'] },
     { name: 'Simulateur automobile 2DOF', cat: 'auto', year: 'Perso', desc: 'Siège de simulation sur deux axes (roulis et tangage) : structure métallique, moteur et potentiomètre, asservissement PID sous Arduino.', tags: ['C', 'Arduino', 'PID'] },
     { name: 'vraiOuFaux', cat: 'web', year: '2026', desc: 'Vérification en direct des débats politiques français, avec validation humaine de chaque verdict.', tags: ['Python', 'IA'] },
